@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "slidetab" do
-  version "1.9.3"
-  sha256 "b8fa3a0ac58b79ad30db7f54723fcbac6794d9e0a02f073c8708def11328490c"
+  version "1.9.4"
+  sha256 "cc5e76027df84d2aba2df911a2df51f9a054eb0c37cf653efb9105970b4edea5"
 
   # Versioned artifact so an uploaded newer DMG can never break `brew install` with a checksum mismatch.
   url "https://slidetab.app/download/SlideTab-#{version}.dmg"
